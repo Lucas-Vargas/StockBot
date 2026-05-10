@@ -1,0 +1,52 @@
+Data Pipeline
+    ├── Web scraper / API collectors
+    ├── Price/chart collector
+    ├── News collector
+    ├── Data cleaner
+    ├── Normalizer
+    └── Database (Raw & Cleaned)
+
+Feature Layer
+    ├── Sentiment analyzer (NLP)
+    ├── Event classification engine
+    ├── Technical indicator library
+    ├── Volatility & Volume calculators
+    └── Market context aggregator
+
+Analysis Models
+    ├── News impact model
+    └── Chart/technical pattern model
+
+Decision Engine
+    ├── Multi-model aggregator
+    ├── Probability & Direction estimator
+    ├── Confidence scorer
+    └── Logic/Explanation generator
+
+Risk Manager
+    ├── User profile validator
+    ├── Portfolio exposure tracker
+    ├── Position sizing calculator
+    └── Risk warning & Limit system
+
+Backtesting Engine
+    ├── Historical data replayer
+    ├── Strategy performance evaluator
+    └── Statistical validator
+
+Paper Trading Engine
+    ├── Real-time market simulator
+    ├── Virtual order book
+    └── Execution logic tester
+
+Dashboard
+    ├── Real-time visualization UI
+    ├── Performance metrics
+    └── Signal & Risk alerts
+
+
+
+https://stooq.com/q/d/?s=aapl.us&get_apikey
+
+
+python -m StockBot.Modules.data_pipeline.collectors.run_stooq_chart_collector AAPL --timeframe 1d
