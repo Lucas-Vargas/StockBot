@@ -4,3 +4,4 @@ psycopg[binary]
 pydantic-settings
 python-dotenv
 requests
+torch

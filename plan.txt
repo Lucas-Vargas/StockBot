@@ -50,3 +50,8 @@ https://stooq.com/q/d/?s=aapl.us&get_apikey
 
 
 python -m StockBot.Modules.data_pipeline.collectors.run_stooq_chart_collector AAPL --timeframe 1d
+
+python -m StockBot.Modules.Analysis.decision_engine.chart_analiser.train --time-horizon 5d --batch-size 32
+
+python -m StockBot.Modules.Analysis.decision_engine.chart_analiser.predict AAPL --time-horizon 5d
+
